@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma To-Do List — El'Ouni Eya</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="todo-app">
+    <header class="app-header">
+      <a href="../index.html" class="back-link">&larr; Retour à l'accueil</a>
+      <h1>Ma To-Do List</h1>
+      <p class="subtitle">Organisez vos objectifs quotidiens avec élégance</p>
+    </header>
+
+    <form class="add-form" id="todo-form">
+      <label for="todo-input" class="visually-hidden">Nouvelle tâche</label>
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="Ajouter une nouvelle tâche..."
+        autocomplete="off"
+      >
+      <button type="submit" class="add-btn">Ajouter</button>
+    </form>
+
+    <p class="feedback-msg" id="feedback-msg" role="alert"></p>
+
+    <nav class="filters" aria-label="Filtrer les tâches">
+      <button type="button" class="filter-btn active" data-filter="all">Toutes</button>
+      <button type="button" class="filter-btn" data-filter="active">Actives</button>
+      <button type="button" class="filter-btn" data-filter="completed">Terminées</button>
+    </nav>
+
+    <ul class="todo-list" id="todo-list"></ul>
+
+    <footer class="app-footer">
+      <span id="remaining-count">0 tâche restante</span>
+      <button type="button" class="clear-btn" id="clear-completed">Effacer terminées</button>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

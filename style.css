@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, #fff1f6 0%, #fbd6e4 100%);
+  color: #4a1024;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.todo-app {
+  width: 100%;
+  max-width: 600px;
+  background-color: #fffcfd;
+  border: 2px solid #f5c6d8;
+  border-radius: 26px;
+  padding: 2.5rem 2.25rem;
+  box-shadow: 0 14px 34px rgba(109, 26, 54, 0.12);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: #9e3156;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.app-header h1 {
+  font-family: 'Georgia', serif;
+  font-size: 2.15rem;
+  color: #6d1a36;
+  margin-bottom: 0.35rem;
+}
+
+.subtitle {
+  color: #8f4a62;
+  font-size: 0.96rem;
+}
+
+.add-form {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 0.85rem 1.1rem;
+  border: 1.5px solid #f4c2d5;
+  border-radius: 14px;
+  background-color: #fff6f9;
+  color: #4a1024;
+  font-family: inherit;
+  font-size: 0.98rem;
+}
+
+.add-form input:focus {
+  outline: none;
+  border-color: #6d1a36;
+  background-color: #ffffff;
+}
+
+.add-btn {
+  background-color: #6d1a36;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 0 1.35rem;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.96rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.add-btn:hover {
+  background-color: #4e1025;
+  transform: translateY(-1px);
+}
+
+.feedback-msg {
+  color: #b22222;
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-height: 1.25rem;
+  margin-top: 0.4rem;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 0.85rem 0 1.35rem;
+}
+
+.filter-btn {
+  background-color: #fff6f9;
+  color: #6d1a36;
+  border: 1.5px solid #f4c2d5;
+  border-radius: 999px;
+  padding: 0.42rem 1.1rem;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #6d1a36;
+  border-color: #6d1a36;
+  color: #ffffff;
+}
+
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  background-color: #fff6f9;
+  border: 1.5px solid #f4c2d5;
+  border-radius: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.todo-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #6d1a36;
+  cursor: pointer;
+}
+
+.todo-text {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #4a1024;
+  word-break: break-word;
+}
+
+.todo-item.completed .todo-text {
+  text-decoration: line-through;
+  color: #a36c80;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.icon-btn {
+  border: 1px solid #f4c2d5;
+  background-color: #ffffff;
+  color: #6d1a36;
+  border-radius: 10px;
+  padding: 0.35rem 0.65rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn:hover {
+  background-color: #ffe0ec;
+}
+
+.icon-btn.delete-btn:hover {
+  background-color: #6d1a36;
+  color: #ffffff;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 1.5rem;
+  color: #9b5a70;
+  font-style: italic;
+}
+
+.app-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1.5px solid #fce4ec;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #7c495b;
+}
+
+.clear-btn {
+  background: transparent;
+  border: none;
+  color: #9e3156;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.clear-btn:hover {
+  color: #6d1a36;
+}
